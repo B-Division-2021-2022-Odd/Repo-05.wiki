@@ -9,11 +9,14 @@
 |3|What should be the dimension of the machine|within 1.5ft*1.5ft*1.5ft*|||Yes|
 |4|Should it be Automatic or Semi Automatic?|Automatic|Yes|||
 |5|Specify the type of dirt separator you require|Grain separator|Yes|||
-|6|How long should be the working duration of machine?|5 hours/day|||Yes|
-|7|Which type of sieve do you want vibrating or rotating sieve?|Vibrating||Yes||
-|8|Which colour the machion should be painted?|black|Yes|||
-|9|What should be the capacity of the machine?|2-3kg|||Yes|
-|10|When the machine should be delivered?|8 weeks|||Yes|
+|6|What would be the main benefit of the model?|It separates both stones and lighter impurities||Yes||
+|7|What other features are expected|It should also be able to run with bluetooth or audio recognition||Yes||
+|8|How long should be the working duration of machine?|5 hours/day|||Yes|
+|9|Which type of sieve do you want vibrating or rotating sieve?|Vibrating||Yes||
+|10|Which colour the machion should be painted?|black|Yes|||
+|11|Do you want machine machine to notify after completion of separation?||Yes||
+|12|What should be the capacity of the machine?|2-3kg|||Yes|
+|13|When the machine should be delivered?|8 weeks|||Yes|
 
 ## Identifying Client's Objectives
 ### Objectives identified
