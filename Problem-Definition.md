@@ -18,8 +18,8 @@
 |12|What should be the capacity of the machine?|2-3kg|||Yes|
 |13|When the machine should be delivered?|8 weeks|||Yes|
 
-## Identifying Client's Objectives
-### Objectives identified
+## 1.2 Identifying Client's Objectives
+### Table 2:Objectives identified
 
 |Sl.no|Objectives|
 |-----|----------|
@@ -27,7 +27,6 @@
 |02| The model should be automatic|
 |03| The model should be of Grain separator|
 |04| The model should be painted in black|
-
 
 Problem definition version 1.1:-
 
@@ -46,17 +45,19 @@ as well as the model should be painted in black color.
 |05| The model should be completed within 8 weeks|
 
 
-## 1.3 Identifying clients function
-|Sl.no|Function|
-|-----|--------|
-|01|What would be the main benefit of the model?|
-|02|What other features are expected?|
-|03|Which type of sieve do you want vibrating or rotating sieve?|
-
 Problem definition version 1.2:-
 
 
 Design a Model that should be automatic and portable the Volume of the project should be 1.5 cubic feet,
  weight should be 2-3 kilograms, model should be completed within 8 weeks, budget of model should be within
 Rs.3000
+
+## 1.3 Identifying Clients Function
+### Table 3:Functions identified
+
+|Sl.no|Function|
+|-----|--------|
+
+
+
 
