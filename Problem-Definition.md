@@ -15,4 +15,10 @@
 |9|What should be the capacity of the machine?|2-3kg|||Yes|
 |10|When the machine should be delivered?|8 weeks|||Yes|
 
+## Identifying Client's Objectives
+### Objectives identified
+
+|Sl.no|Objectives|
+|-----|----------|
+
 
