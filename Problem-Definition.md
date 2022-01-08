@@ -53,3 +53,10 @@ as well as the model should be painted in black color.
 |02|What other features are expected?|
 |03|Which type of sieve do you want vibrating or rotating sieve?|
 
+Problem definition version 1.2:-
+
+
+Design a Model that should be automatic and portable the Volume of the project should be 1.5 cubic feet,
+ weight should be 2-3 kilograms, model should be completed within 8 weeks, budget of model should be within
+Rs.3000
+
