@@ -57,6 +57,17 @@ Rs.3000
 
 |Sl.no|Function|
 |-----|--------|
+|01| The model should separate both stones and lighter impurities|
+|02|The model should be able to run with bluetooth or audio recognition|
+|03| The model should be of vibrating sieve|
+|04| The model should notify after completion of separation|
+
+Problem definition version 1.3:-
+
+design a model that should be automatic and portable and its volume is 1.5 cubic feet, cost should be within Rs.3000
+the model functions like it separates both stones and lighter impurities and the model is capable to run with bluetooth
+or audio recognition, The contains vibrating sieve and even the model notifies after completion of separation.
+
 
 
 
