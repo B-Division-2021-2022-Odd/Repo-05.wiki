@@ -35,7 +35,7 @@ Design a model that should be portable and it should be Automatic then the model
 as well as the model should be painted in black color.
 
 ## 1.3 Identifying Client's Constraints
-### Table 2: Constraints identified
+### Table 3: Constraints identified
 |Sl.no|Constraints|
 |-----|-----------|
 |01| The budget of the model should be within Rs.3000|
@@ -53,7 +53,7 @@ Design a Model that should be automatic and portable the Volume of the project s
 Rs.3000
 
 ## 1.4 Identifying Clients Function
-### Table 3:Functions identified
+### Table 4:Functions identified
 
 |Sl.no|Function|
 |-----|--------|
