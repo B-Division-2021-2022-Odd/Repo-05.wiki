@@ -34,7 +34,7 @@ Problem definition version 1.1:-
 Design a model that should be portable and it should be Automatic then the model should be designed as a Grain Separator
 as well as the model should be painted in black color.
 
-## 1.2 Identifying Client's Constraints
+## 1.3 Identifying Client's Constraints
 ### Table 2: Constraints identified
 |Sl.no|Constraints|
 |-----|-----------|
@@ -52,7 +52,7 @@ Design a Model that should be automatic and portable the Volume of the project s
  weight should be 2-3 kilograms, model should be completed within 8 weeks, budget of model should be within
 Rs.3000
 
-## 1.3 Identifying Clients Function
+## 1.4 Identifying Clients Function
 ### Table 3:Functions identified
 
 |Sl.no|Function|
