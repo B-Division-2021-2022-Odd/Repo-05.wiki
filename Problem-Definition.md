@@ -14,7 +14,7 @@
 |8|How long should be the working duration of machine?|5 hours/day|||Yes|
 |9|Which type of sieve do you want vibrating or rotating sieve?|Vibrating||Yes||
 |10|Which colour the machion should be painted?|black|Yes|||
-|11|Do you want machine machine to notify after completion of separation?|yes||yes|
+|11|Do you want machine machine to notify after completion of separation?|yes|yes|||
 |12|What should be the capacity of the machine?|2-3kg|||Yes|
 |13|When the machine should be delivered?|8 weeks|||Yes|
 
