@@ -46,3 +46,10 @@ as well as the model should be painted in black color.
 |05| The model should be completed within 8 weeks|
 
 
+## 1.3 Identifying clients function
+|Sl.no|Function|
+|-----|--------|
+|01|What would be the main benefit of the model?|
+|02|What other features are expected?|
+|03|Which type of sieve do you want vibrating or rotating sieve?|
+
