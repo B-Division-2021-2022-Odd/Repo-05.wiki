@@ -39,9 +39,10 @@ as well as the model should be painted in black color.
 ### Table 2: Constraints identified
 |Sl.no|Constraints|
 |-----|-----------|
-|01| The model separates both stones and lighter impurities|
-|02| The model should also be able to run with bluetooth or audio recognition|
-|03| The model should be of vibrating sieve|
- 
+|01| The budget of the model should be within Rs.3000|
+|02| The volume of the model should be 1.5 cubic feet|
+|03| The working duration of the model per day is 5 hours|
+|04| The weight of the model should be 2-3 kilograms|
+|05| The model should be completed within 8 weeks|
 
 
