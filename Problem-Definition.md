@@ -7,7 +7,7 @@
 |1|What is your budget?|Rs 3000|||yes|
 |2|Should it be portable or fixed?|Portable|yes|||
 |3|What should be the dimension of the machine|within 1.5ft*1.5ft*1.5ft*|||Yes|
-|4|Should it be Automatic or Semi Automatic?|Automatic|Yes|||
+|4|Should it be Automatic or Semi Automatic?| semi Automatic|Yes|||
 |5|Specify the type of dirt separator you require|Grain separator|Yes|||
 |6|What would be the main benefit of the model?|It separates both stones and lighter impurities||Yes||
 |7|What other features are expected?|It should also be able to run with bluetooth or audio recognition||Yes||
@@ -31,7 +31,7 @@
 Problem definition version 1.1:-
 
 
-Design a machine that should be portable and it should be Automatic then the machine should be designed as a Grain Separator
+Design a machine that should be portable and it should be semi Automatic then the machine should be designed as a Grain Separator
 as well as the machine should be painted in black color.
 
 ## 1.3 Identifying Client's Constraints
@@ -64,7 +64,7 @@ Rs.3000
 
 Problem definition version 1.3:-
 
-design a machine that should be automatic and portable and its volume is 1.5 cubic feet, cost should be within Rs.3000
+design a machine that should be semi automatic and portable and its volume is 1.5 cubic feet, cost should be within Rs.3000
 the machine functions like it separates both stones and lighter impurities and the model is capable to run with bluetooth
 or audio recognition, The contains vibrating sieve and even the machine notifies after completion of separation.
 
