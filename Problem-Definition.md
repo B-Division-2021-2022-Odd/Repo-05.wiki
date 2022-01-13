@@ -8,15 +8,15 @@
 |2|Should it be portable or fixed?|Portable|yes|||
 |3|What should be the dimension of the machine|within 1.5ft*1.5ft*1.5ft*|||Yes|
 |4|Should it be Automatic or Semi Automatic?| semi Automatic|Yes|||
-|5|Specify the type of dirt separator you require|Grain separator|Yes|||
-|6|What would be the main benefit of the model?|It separates both stones and lighter impurities||Yes||
+|5|Specify the type of dirt separator you require|Grain and husk separator|Yes|||
+|6|What would be the main benefit of the model?|It separates lighter impurities such as husk from grains.||Yes||
 |7|What other features are expected?|It should also be able to run with bluetooth or audio recognition||Yes||
-|8|How long should be the working duration of machine?|5 hours/day|||Yes|
+|8|How long should be the working duration of machine?|1 hours/day|||Yes|
 |9|Which type of sieve do you want vibrating or rotating sieve?|Vibrating||Yes||
 |10|Which colour the machion should be painted?|black|Yes|||
 |11|Do you want machine to notify after completion of separation?|yes||yes||
 |12|What should be the capacity of the machine?|2-3kg|||Yes|
-|13|When the machine should be delivered?|8 weeks|||Yes|
+|13|When the machine should be delivered?|3 months|||Yes|
 
 ## 1.2 Identifying Client's Objectives
 ### Table 2:Objectives identified
@@ -25,7 +25,7 @@
 |-----|----------|
 | 01| The machine should be portable|
 |02| The machine should be automatic|
-|03| The machine should be of Grain separator|
+|03| The machine should separate grain from husk.|
 |04| The machine should be painted in black|
 
 Problem definition version 1.1:-
