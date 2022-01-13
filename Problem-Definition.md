@@ -57,7 +57,7 @@ Rs.3000
 
 |Sl.no|Function|
 |-----|--------|
-|01| The machine should separate both stones and lighter impurities|
+|01| The machine should separate wheat and husk|
 |02|The machine should be able to run with bluetooth or audio recognition|
 |03| The machine should be of vibrating sieve|
 |04| The machine should notify after completion of separation|
