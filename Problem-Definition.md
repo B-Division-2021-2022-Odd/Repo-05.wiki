@@ -23,16 +23,16 @@
 
 |Sl.no|Objectives|
 |-----|----------|
-| 01| The model should be portable|
-|02| The model should be automatic|
-|03| The model should be of Grain separator|
-|04| The model should be painted in black|
+| 01| The machine should be portable|
+|02| The machine should be automatic|
+|03| The machine should be of Grain separator|
+|04| The machine should be painted in black|
 
 Problem definition version 1.1:-
 
 
-Design a model that should be portable and it should be Automatic then the model should be designed as a Grain Separator
-as well as the model should be painted in black color.
+Design a machine that should be portable and it should be Automatic then the machine should be designed as a Grain Separator
+as well as the machine should be painted in black color.
 
 ## 1.3 Identifying Client's Constraints
 ### Table 3: Constraints identified
@@ -42,14 +42,14 @@ as well as the model should be painted in black color.
 |02| The volume of the model should be 1.5 cubic feet|
 |03| The working duration of the model per day is 5 hours|
 |04| The weight of the model should be 2-3 kilograms|
-|05| The model should be completed within 8 weeks|
+|05| The machine should be completed within 8 weeks|
 
 
 Problem definition version 1.2:-
 
 
-Design a Model that should be automatic and portable the Volume of the project should be 1.5 cubic feet,
- weight should be 2-3 kilograms, model should be completed within 8 weeks, budget of model should be within
+Design a Machine that should be automatic and portable the Volume of the project should be 1.5 cubic feet,
+ weight should be 2-3 kilograms, model should be completed within 8 weeks, budget of machine should be within
 Rs.3000
 
 ## 1.4 Identifying Clients Function
@@ -57,16 +57,16 @@ Rs.3000
 
 |Sl.no|Function|
 |-----|--------|
-|01| The model should separate both stones and lighter impurities|
-|02|The model should be able to run with bluetooth or audio recognition|
-|03| The model should be of vibrating sieve|
-|04| The model should notify after completion of separation|
+|01| The machine should separate both stones and lighter impurities|
+|02|The machine should be able to run with bluetooth or audio recognition|
+|03| The machine should be of vibrating sieve|
+|04| The machine should notify after completion of separation|
 
 Problem definition version 1.3:-
 
-design a model that should be automatic and portable and its volume is 1.5 cubic feet, cost should be within Rs.3000
-the model functions like it separates both stones and lighter impurities and the model is capable to run with bluetooth
-or audio recognition, The contains vibrating sieve and even the model notifies after completion of separation.
+design a machine that should be automatic and portable and its volume is 1.5 cubic feet, cost should be within Rs.3000
+the machine functions like it separates both stones and lighter impurities and the model is capable to run with bluetooth
+or audio recognition, The contains vibrating sieve and even the machine notifies after completion of separation.
 
 
 
