@@ -1,6 +1,6 @@
 # 2.1 Establishing Functions
    
-      Table 1:list all identified functions
+     ###  Table 1:list all identified functions
 
 |sl.no| Function from user Perspective| Functions from designer Perspective|
 |-----|--------------------------------|-----------------------------------|
