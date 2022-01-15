@@ -48,7 +48,7 @@ Design a machine that should be portable and it should be semi Automatic then th
 Problem definition version 1.2:-
 
 
-Design a Machine that should be automatic and portable the Volume of the project should be 1.5 cubic feet,
+Design a Machine that should be semi automatic and portable the Volume of the project should be 1.5 cubic feet,
  weight should be 2-3 kilograms, model should be completed within 8 weeks, budget of machine should be within
 Rs.3000
 
