@@ -18,5 +18,11 @@
 |12|| Indicate user after the storing clean wheat|
 |13|| Casing|
 
-## # Function tree
+# 2.2 Function tree
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-05/blob/main/IMG_20220115_210116.jpg)
+
+# 2.3 Establishing Means Morphological Chart
+| Sl no. |Functions| Mean 1| Mean 2| Mean 3| Mean 4|
+|--------|---------|-------|-------|-------|-------|
+| 01 | Open/Close lid|-----|-------|-------|-------|
+|02| Collect husk |
