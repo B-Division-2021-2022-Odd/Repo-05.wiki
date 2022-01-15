@@ -1,0 +1,19 @@
+# 2.1 Establishing Functions
+   
+      Table 1:list all identified functions
+
+|sl.no| Function from user Perspective| Functions from designer Perspective|
+|-----|--------------------------------|-----------------------------------|
+|01|Separation of wheat from granules| Indicate on/off|
+|02| Fill wheat| Collect wheat grain|
+|03|Turn on/off the system| open the close lid|
+|04| User interface| Check availability of wheat grain|
+|05||Indicate availability of wheat grains|
+|06||Move wheat to separating section|
+|07|| clean the wheat|
+|08|| collect the wheat|
+|09|| Indicate after collection of husk|
+|10||Pass the clean wheat to storage section|
+|11|| Store clean wheat|
+|12|| Indicate user after the storing clean wheat|
+|13|| Casing|
