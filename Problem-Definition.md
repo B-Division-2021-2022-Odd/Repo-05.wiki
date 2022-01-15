@@ -10,7 +10,7 @@
 |4|Should it be Automatic or Semi Automatic?| semi Automatic|Yes|||
 |5|Specify the type of dirt separator you require|Wheat and husk separator|Yes|||
 |6|What would be the main benefit of the model?|It should separate husk from wheat||Yes||
-|7|Do you want your machine do be user friendly|Yes|Yes|||
+|7|Do you want your machine to be user friendly|Yes|Yes|||
 |8|How long should be the working duration of machine?|1 hours/day|||Yes|
 |9|Do you want machine to notify after completion of separation?|yes||yes||
 |10|What should be the capacity of the machine?|2-3kg|||Yes|
