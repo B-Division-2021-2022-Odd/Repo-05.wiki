@@ -25,6 +25,7 @@
 | Sl no. |Functions| Mean 1| Mean 2| Mean 3| Mean 4|
 |--------|---------|-------|-------|-------|-------|
 | 01 | Open/Close lid|-----|-------|-------|-------|
-|02| Collect husk | ![metal-sheet-square-shape-box-598-w300](https://user-images.githubusercontent.com/96829376/149629715-b270ed5a-09fd-498d-9765-c64c80f52475.jpg)Square Box |
+|02| Collect husk | ![metal-sheet-square-shape-box-598-w300](https://user-images.githubusercontent.com/96829376/149629715-b270ed5a-09fd-498d-9765-c64c80f52475.jpg)Square Box | ![images (1)](https://user-images.githubusercontent.com/96829376/149630717-8ec1ff38-8f9d-4aa0-bc03-ba685f983477.jpeg) Stain less box|
+ 
 
 
