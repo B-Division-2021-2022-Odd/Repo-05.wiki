@@ -11,7 +11,7 @@
 |05||Indicate availability of wheat grains|
 |06||Move wheat to separating section|
 |07|| clean the wheat|
-|08|| collect the wheat|
+|08|| collect the Husk|
 |09|| Indicate after collection of husk|
 |10||Pass the clean wheat to storage section|
 |11|| Store clean wheat|
