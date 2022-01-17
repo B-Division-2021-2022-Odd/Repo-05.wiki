@@ -4,7 +4,7 @@
 
 |sl.no| Function from user Perspective| Functions from designer Perspective|
 |-----|--------------------------------|-----------------------------------|
-|01|Separation of wheat from granules| Indicate on/off|
+|01|Separation of wheat from granules| On/off|
 |02| Fill wheat| Collect wheat grain|
 |03|Turn on/off the system| open the close lid|
 |04| User interface| Check availability of wheat grain|
@@ -28,7 +28,7 @@
 |02| Storage husk | ![metal-sheet-square-shape-box-598-w300](https://user-images.githubusercontent.com/96829376/149629715-b270ed5a-09fd-498d-9765-c64c80f52475.jpg)Square Box | ![images (1)](https://user-images.githubusercontent.com/96829376/149630717-8ec1ff38-8f9d-4aa0-bc03-ba685f983477.jpeg) Stain less box|![images (2)](https://user-images.githubusercontent.com/96829376/149630884-0be688a2-56aa-40ff-9d05-8005e0b191a2.jpeg) Cylinder shaped|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh1Pa-ImAmLS-RJxVqoWuA40P8CDRh5mL3DA&usqp=CAU) Collapsible steel container|
 |03|Indicate on/off|LED![](https://m.media-amazon.com/images/I/417ofv1fVpL._SX342_.jpg)|![,](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbe5FZlhuHHinWx0DQnnP9bhmE629m5P9b8A&usqp=CAU) Power switch|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg4tlO2s7MsKqDFFhRqENZFem1ZbYXo-EW-g&usqp=CAU) Button|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFNGDXhCkk7dfsZ4CHb1_fqmRJpzOlDojIlg&usqp=CAU) Sensor switch|
 |04|Availability|![](https://3.imimg.com/data3/IW/UM/GLADMIN-34692/optical-proximity-sensor-500x500.jpg)Optical proximity sensor|![](https://images.ctfassets.net/vne94x762vsn/7tMaS5Z73JzA4hPCMuTCGo/9e94af41788ddd5c380ad4bf08652376/sensorwide.png)Capacitive proximity sensors|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR7nUUPtR8tZqXs7QYlA54hzv1yC9zGHSoFw&usqp=CAU) Inductive proximity sensor|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7gIn2ynB99-BvjxETOHABhXOOaop5pHw_Ig&usqp=CAU) Sensor of multiworking|
-|05|Clean the wheat| ![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCNQDLgl0jYGGZFyeTR-K1k4Jlq0Vsd6mKOH38kJSt9A217v2sC6Va-iscqDd9TwIs1l0&usqp=CAU) Clean service|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq3YypEVvw8Xv8sF3z4EJcFcqMvQlicNlXjIympKzSNmEqzslrAvomazbBQhI7zv9H0Fc&usqp=CAU) Fan|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg-xK9Pfdyfauz-BTjFQwNOplqgLfz1v4yvA&usqp=CAU) Vacuum |![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT5e4mbg1V88AEwrBQUiFi_aRgJlbMOw48DA&usqp=CAU)Elevator blower fan|
+|05|Clean the wheat| ![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCNQDLgl0jYGGZFyeTR-K1k4Jlq0Vsd6mKOH38kJSt9A217v2sC6Va-iscqDd9TwIs1l0&usqp=CAU) Clean service|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq3YypEVvw8Xv8sF3z4EJcFcqMvQlicNlXjIympKzSNmEqzslrAvomazbBQhI7zv9H0Fc&usqp=CAU) Fan|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg-xK9Pfdyfauz-BTjFQwNOplqgLfz1v4yvA&usqp=CAU) Vacuum |![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT5e4mbg1V88AEwrBQUiFi_aRgJlbMOw48DA&usqp=CAU) Blower fan|
 
  
  
