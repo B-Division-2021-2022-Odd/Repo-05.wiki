@@ -20,12 +20,11 @@
 
 # 2.2 Function tree
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-05/blob/main/flowchart.jpg)
-
 # 2.3 Sub Systems Identified
-  1.Separation                                                                                                                                                   
-  2.Storage                                                                                                                                                         
-  3.Indication                                                                                                                                                    
-  4.Casing                                                                                                                                                       
+ ###  1.Separation                                                                                                                                                   
+ ###  2.Storage                                                                                                                                                         
+  ### 3.Indication                                                                                                                                                    
+ ###  4.Casing                                                                                                                                                       
 
 # 2.4 Establishing Means Morphological Chart
 | Sl no. |Functions| Mean 1| Mean 2| Mean 3| Mean 4|
@@ -37,7 +36,9 @@
 |05|Clean the wheat| ![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCNQDLgl0jYGGZFyeTR-K1k4Jlq0Vsd6mKOH38kJSt9A217v2sC6Va-iscqDd9TwIs1l0&usqp=CAU) Clean service|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq3YypEVvw8Xv8sF3z4EJcFcqMvQlicNlXjIympKzSNmEqzslrAvomazbBQhI7zv9H0Fc&usqp=CAU) Fan|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg-xK9Pfdyfauz-BTjFQwNOplqgLfz1v4yvA&usqp=CAU) Vacuum |![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT5e4mbg1V88AEwrBQUiFi_aRgJlbMOw48DA&usqp=CAU) Blower fan|
 
 # 2.5 Concept Generation                                                                                                                                         
-## 2.5.1 Concept 1                                                                                                                                                    
+##  2.5.1 Concept 1  
+![20220118_220312](https://user-images.githubusercontent.com/96829376/149984475-23bebe5e-bde2-4cf8-a1c9-90790e185d64.jpg)
+                                                                                                                                                  
 
 
 
