@@ -40,6 +40,9 @@
 ![20220118_220312](https://user-images.githubusercontent.com/96829376/149984475-23bebe5e-bde2-4cf8-a1c9-90790e185d64.jpg)
 ## 2.5.2 Concept 2
 ![IMG-20220118-WA0035](https://user-images.githubusercontent.com/96829376/149987730-f79ee3b5-df97-4957-8d48-d0f7d897508d.jpg)
+## 2.5.3 Concept 3
+![IMG-20220118-WA0036 (1)](https://user-images.githubusercontent.com/96829376/149989273-83a57cdb-d59d-4995-9072-06a6deffc459.jpg)
+
 
                                                                                                                                                   
 
