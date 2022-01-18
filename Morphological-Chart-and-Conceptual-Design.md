@@ -30,6 +30,8 @@
 |04|Availability|![](https://3.imimg.com/data3/IW/UM/GLADMIN-34692/optical-proximity-sensor-500x500.jpg)Optical proximity sensor|![](https://images.ctfassets.net/vne94x762vsn/7tMaS5Z73JzA4hPCMuTCGo/9e94af41788ddd5c380ad4bf08652376/sensorwide.png)Capacitive proximity sensors|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR7nUUPtR8tZqXs7QYlA54hzv1yC9zGHSoFw&usqp=CAU) Inductive proximity sensor|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7gIn2ynB99-BvjxETOHABhXOOaop5pHw_Ig&usqp=CAU) Sensor of multiworking|
 |05|Clean the wheat| ![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCNQDLgl0jYGGZFyeTR-K1k4Jlq0Vsd6mKOH38kJSt9A217v2sC6Va-iscqDd9TwIs1l0&usqp=CAU) Clean service|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq3YypEVvw8Xv8sF3z4EJcFcqMvQlicNlXjIympKzSNmEqzslrAvomazbBQhI7zv9H0Fc&usqp=CAU) Fan|![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg-xK9Pfdyfauz-BTjFQwNOplqgLfz1v4yvA&usqp=CAU) Vacuum |![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT5e4mbg1V88AEwrBQUiFi_aRgJlbMOw48DA&usqp=CAU) Blower fan|
 
+
+
  
  
 
