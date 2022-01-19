@@ -48,7 +48,7 @@ Problem definition version 1.2:-
 
 
 Design a Machine that should be semi automatic and portable the Volume of the project should be 1.5 cubic feet,
- weight should be 2-3 kilograms, model should be completed within 3 months, budget of machine should be within
+ weight should be 2-3 kilograms, machine  should be completed within 3 months, budget of machine should be within
 Rs.3000
 
 ## 1.4 Identifying Clients Function
@@ -62,7 +62,7 @@ Rs.3000
 
 Problem definition version 1.3:-
 
-design a machine that should separate husk from wheat ,the function of machine is to separate lighter impurities such as husk from wheat and it should accept user inputs.The machine should notify after completion of separation.
+design a machine that should separate husk from wheat , the machine should be portable ,the machine should be semi automatic and the volume of the machine should be 1.5 cubic feet ,weight should be 2-3 kilograms, model should be completed within 3 months and the budget of the machine should be within Rs.3000 the function of machine is to separate lighter impurities such as husk from wheat and it should accept user inputs.The machine should notify after completion of separation.
 
 
 
