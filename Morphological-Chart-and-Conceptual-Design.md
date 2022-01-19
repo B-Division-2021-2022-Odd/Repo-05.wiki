@@ -43,7 +43,7 @@
 ## 2.5.3 Concept 3
 ![IMG-20220118-WA0036 (1)](https://user-images.githubusercontent.com/96829376/149989273-83a57cdb-d59d-4995-9072-06a6deffc459.jpg)
 ## 2.5.3 Concept 4
-
+![](https://github.com/B-Division-2021-2022-Odd/Repo-05/blob/main/cd4.jpg)
 
                                                                                                                                                   
 
